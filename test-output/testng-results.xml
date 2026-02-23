@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-23T20:45:37Z" name="Default suite" finished-at="2026-02-23T20:46:10Z" duration-ms="33530">
+    <groups>
+    </groups>
+    <test started-at="2026-02-23T20:45:37Z" name="Default test" finished-at="2026-02-23T20:46:10Z" duration-ms="33530">
+      <class name="com.ruchika.Webroot.FormCheckoutPage">
+        <test-method signature="validateBillingForm()[pri:0, instance:com.ruchika.Webroot.FormCheckoutPage@31ea9581]" started-at="2026-02-23T20:45:37Z" name="validateBillingForm" finished-at="2026-02-23T20:46:10Z" duration-ms="33493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateBillingForm -->
+      </class> <!-- com.ruchika.Webroot.FormCheckoutPage -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
